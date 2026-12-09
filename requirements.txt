@@ -1,0 +1,16 @@
+# Tlapixqui Local · dependencias para CORRER el agente (Python 3.11 o 3.12).
+# TODAS las versiones fijas, tomadas del SBOM de la instalación limpia (sbom.json).
+# Hallazgo: con solo openvino-genai fijo, pip resolvió openvino 2026.5.1 en la instalación
+# limpia y 2026.5.0 en la de desarrollo. Fijar todo evita esa diferencia.
+openvino-genai==2026.5.0.0
+openvino==2026.5.1
+openvino-tokenizers==2026.5.0.0
+openvino-telemetry==2026.5.1
+numpy==2.5.5
+psutil==7.2.2
+pytest==8.4.2
+pluggy==1.7.0
+iniconfig==2.3.1
+packaging==26.4
+Pygments==2.21.0
+colorama==0.4.6

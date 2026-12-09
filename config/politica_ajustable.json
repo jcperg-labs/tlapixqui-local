@@ -1,0 +1,16 @@
+{
+  "descripcion": "Parámetros que el equipo de ingeniería SÍ puede afinar sin tocar la seguridad.",
+  "umbrales": {
+    "gasto_caida_revisar_pct": 15.0,
+    "gasto_caida_urgente_pct": 30.0,
+    "presion_var_revisar_pct": 10.0,
+    "presion_var_urgente_pct": 20.0,
+    "corte_agua_alza_revisar_pts": 5.0,
+    "corte_agua_alza_urgente_pts": 10.0
+  },
+  "max_alertas_por_solicitud": 10,
+  "max_largo_entrada": 600,
+  "max_tokens_plan": 96,
+  "max_tokens_texto": 220,
+  "max_tokens_aviso": 300
+}

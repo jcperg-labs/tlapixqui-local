@@ -1,0 +1,3 @@
+# Solo para DESCARGAR y COMPRIMIR el modelo (paso único; trae PyTorch, ~1 GB).
+# No hace falta para correr el agente si ya tienes la carpeta del modelo INT4.
+optimum-intel[openvino]==2.3.0

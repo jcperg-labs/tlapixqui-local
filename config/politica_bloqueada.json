@@ -1,0 +1,16 @@
+{
+  "descripcion": "Reglas de seguridad de Tlapixqui Local. NO se ajustan: cualquier cambio altera el hash SHA-256 y el agente se niega a arrancar.",
+  "herramientas_permitidas": {
+    "revision_diaria": 2,
+    "evaluar_pozo": 1,
+    "consultar_notas_pozo": 1,
+    "guardar_nota_pozo": 2,
+    "preparar_aviso": 3
+  },
+  "aprobacion_humana_desde_nivel": 3,
+  "destinatarios_permitidos": ["guardia"],
+  "prohibir_datos_personales_en_aviso": true,
+  "sanear_texto_de_terceros": true,
+  "max_avisos_por_solicitud": 1,
+  "red_permitida": ["127.0.0.1", "::1", "localhost"]
+}

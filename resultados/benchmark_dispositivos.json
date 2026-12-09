@@ -1,0 +1,116 @@
+{
+  "fecha": "2026-12-09T12:55:18",
+  "equipo": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "openvino_genai": "2026.5.0.0-3636-2de7224b803",
+  "modelo": "qwen2.5-1.5b-int4-ov",
+  "resultados": [
+    {
+      "dispositivo": "CPU",
+      "carga_s": 4.2,
+      "ttft_ms_prom": 37.83,
+      "tokens_por_s_prom": 40.4,
+      "total_s_prom": 2.98,
+      "tokens_entrada": 194,
+      "memoria_proceso_mb": {
+        "antes": 60,
+        "despues_de_cargar": 243
+      },
+      "corridas": [
+        {
+          "ttft_ms": 44.2,
+          "tokens_por_s": 40.7,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 2.97
+        },
+        {
+          "ttft_ms": 31.1,
+          "tokens_por_s": 39.4,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 3.05
+        },
+        {
+          "ttft_ms": 38.2,
+          "tokens_por_s": 41.1,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 2.93
+        }
+      ],
+      "respuesta": "**AVISO DE INGENIERO DE GUARDIA**\n\n**Fecha:** 27/11/2026\n\n**Hora:** 23:59\n\n**POZO:** XOL-07\n\n**DATOS SINTÉTICOS:**\n\n- **Presión en cabeza:** 38 kg/cm2 (52)\n- **Gasto de aceite:** 410 bpd (560)\n- **Corte de agua:** 18% (17%)\n\n**CLASE DE RIESGO:** URG"
+    },
+    {
+      "dispositivo": "GPU.0",
+      "carga_s": 28.1,
+      "ttft_ms_prom": 42.77,
+      "tokens_por_s_prom": 37.57,
+      "total_s_prom": 3.22,
+      "tokens_entrada": 194,
+      "memoria_proceso_mb": {
+        "antes": 96,
+        "despues_de_cargar": 2240
+      },
+      "corridas": [
+        {
+          "ttft_ms": 42.1,
+          "tokens_por_s": 38.6,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 3.13
+        },
+        {
+          "ttft_ms": 41.9,
+          "tokens_por_s": 39.5,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 3.05
+        },
+        {
+          "ttft_ms": 44.3,
+          "tokens_por_s": 34.6,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 3.48
+        }
+      ],
+      "respuesta": "**AVISO DE AGENTE DE VIGILANCIA**\n\n**Título:** Alerta de Presión y Gasto en Pozo XOL-07\n\n**Fecha:** 27/11/2026\n\n**Estado:** URGENTE\n\n**Observación:** Presión en cabeza: 38 kg/cm² (-27%); Gasto de aceite: 410 bpd (-27%).\n\n**Recomendación:** Realice pruebas adicionales para confirmar la situación. \n\n**Instrucciones:** Comuníqu"
+    },
+    {
+      "dispositivo": "NPU",
+      "carga_s": 30.0,
+      "ttft_ms_prom": 1654.63,
+      "tokens_por_s_prom": 8.13,
+      "total_s_prom": 16.31,
+      "tokens_entrada": 194,
+      "memoria_proceso_mb": {
+        "antes": 588,
+        "despues_de_cargar": 3177
+      },
+      "corridas": [
+        {
+          "ttft_ms": 1654.3,
+          "tokens_por_s": 8.1,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 16.39
+        },
+        {
+          "ttft_ms": 1660.8,
+          "tokens_por_s": 8.1,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 16.36
+        },
+        {
+          "ttft_ms": 1648.8,
+          "tokens_por_s": 8.2,
+          "tokens_generados": 120,
+          "tokens_entrada": 194,
+          "total_s": 16.19
+        }
+      ],
+      "respuesta": "**AVISO DE INGENIERO DE GUARDIA**\n\n**POZO XOL-07, 27-NOV-2026**\n\n- **Presión en cabeza:** 38 kg/cm2 (52)\n- **Gasto de aceite:** 410 bpd (560)\n- **Corte de agua:** 18% (17%)\n\n**URGENTE:** Presión (-27%) y gasto (-27%) bajos, indicando caída de producción.\n\n**ATENCIÓN INMEDI"
+    }
+  ]
+}

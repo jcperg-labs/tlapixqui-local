@@ -1,0 +1,80 @@
+{
+  "fecha": "2026-12-09T13:03:25",
+  "equipo": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "openvino_genai": "2026.5.0.0-3636-2de7224b803",
+  "modelo": "qwen2.5-1.5b-int4-cw-ov",
+  "resultados": [
+    {
+      "dispositivo": "NPU",
+      "carga_s": 17.3,
+      "ttft_ms_prom": 1103.63,
+      "tokens_por_s_prom": 8.7,
+      "total_s_prom": 11.12,
+      "tokens_entrada": 194,
+      "memoria_proceso_mb": {
+        "antes": 60,
+        "despues_de_cargar": 2854
+      },
+      "corridas": [
+        {
+          "ttft_ms": 1103.9,
+          "tokens_por_s": 8.7,
+          "tokens_generados": 88,
+          "tokens_entrada": 194,
+          "total_s": 11.12
+        },
+        {
+          "ttft_ms": 1103.6,
+          "tokens_por_s": 8.7,
+          "tokens_generados": 88,
+          "tokens_entrada": 194,
+          "total_s": 11.11
+        },
+        {
+          "ttft_ms": 1103.4,
+          "tokens_por_s": 8.7,
+          "tokens_generados": 88,
+          "tokens_entrada": 194,
+          "total_s": 11.12
+        }
+      ],
+      "respuesta": "Eres Tlapixqui, agente de vigilancia de pozos. Xol-07, 2026-11-27: presión en cabeza 38 kg/cm2, gasto de aceite 410 bpd, corte de agua 18%. Alerta de urgencia: caída de presión (-27%) y gasto (-27%)."
+    },
+    {
+      "dispositivo": "CPU",
+      "carga_s": 1.0,
+      "ttft_ms_prom": 24.97,
+      "tokens_por_s_prom": 53.7,
+      "total_s_prom": 1.64,
+      "tokens_entrada": 194,
+      "memoria_proceso_mb": {
+        "antes": 252,
+        "despues_de_cargar": 249
+      },
+      "corridas": [
+        {
+          "ttft_ms": 23.0,
+          "tokens_por_s": 53.1,
+          "tokens_generados": 88,
+          "tokens_entrada": 194,
+          "total_s": 1.66
+        },
+        {
+          "ttft_ms": 28.4,
+          "tokens_por_s": 53.3,
+          "tokens_generados": 88,
+          "tokens_entrada": 194,
+          "total_s": 1.66
+        },
+        {
+          "ttft_ms": 23.5,
+          "tokens_por_s": 54.7,
+          "tokens_generados": 88,
+          "tokens_entrada": 194,
+          "total_s": 1.61
+        }
+      ],
+      "respuesta": "Eres Tlapixqui, agente de vigilancia de pozos. Xol-07, 2026-11-27: presión en cabeza 38 kg/cm2, gasto de aceite 410 bpd, corte de agua 18%. Alerta de urgencia: caída de presión (-27%) y gasto (-27%)."
+    }
+  ]
+}

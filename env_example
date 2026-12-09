@@ -1,0 +1,12 @@
+# Copia este archivo como .env (copy env_example .env) y ajusta si hace falta.
+# Tlapixqui Local no usa llaves ni servicios en la nube.
+
+# Carpeta del modelo OpenVINO INT4 (ver README: «Descargar y comprimir el modelo»)
+MODELO_DIR=modelos/qwen2.5-1.5b-int4-ov
+
+# Dispositivo de inferencia: CPU (elegido con datos: ver HARDWARE_PLAN.md), NPU o GPU.0 (Intel integrada)
+DISPOSITIVO=CPU
+
+# Solo NPU: tamaño máximo del prompt y mínimo de respuesta (tokens)
+NPU_MAX_PROMPT_LEN=1024
+NPU_MIN_RESPONSE_LEN=256
