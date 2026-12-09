@@ -1,0 +1,12 @@
+# Nunca al repositorio: entorno, modelos, configuración local y datos generados
+.venv/
+__pycache__/
+*.pyc
+.env
+modelos/
+memoria/
+bitacora/
+bandeja_salida/
+dist/
+*.zip
+.pytest_cache/
